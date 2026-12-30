@@ -13,7 +13,7 @@ g(\omega)=20 \log_{10} \left| F(\omega) \right| = -10 \log_{10}\{1+(0.5\omega)^2
 \phi(\omega)=-\tan^{-1}(0.5\omega) [deg] \cdots (3)
 ```
 
-横軸を角周波数$\omega [rad/sec]$に関する対数目盛りとして、$`g(\omega), \phi(\omega)`$をプロットしたグラフをボード線図(Bode線図)という。
+横軸を角周波数$`\omega [rad/sec]`$に関する対数目盛りとして、$`g(\omega), \phi(\omega)`$をプロットしたグラフをボード線図(Bode線図)という。
 ボード線図をFig. 1, Fig. 2に示す。
 
 ![./ans_bode_mode.gif](./ans_bode_mode.gif)
