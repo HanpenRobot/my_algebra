@@ -43,14 +43,14 @@ def draw(n: int):
     FIGURE_SIZE = (5, 5)
     Y_AXIS_MAX = 0
     Y_AXIS_MIN = -25.0
-    X_AXIS_MAX = 50.0
+    X_AXIS_MAX = 100.0
     X_AXIS_MIN = 0.0
 
     TITLE_FONT_SIZE = 14
     LABEL_FONT_SIZE = 16
     plt.cla()
     plt.xlabel(r"$\omega$ [rad/sec]", fontsize=LABEL_FONT_SIZE)
-    plt.ylabel(r"$g$ [dB]", fontsize=LABEL_FONT_SIZE, rotation=0)
+    plt.ylabel(r"$g$ [dB]", fontsize=LABEL_FONT_SIZE, rotation=90)
     plt.grid(which="both", color=GRID_COLOR, linestyle="--", linewidth=GRID_LINE_WIDTH)
 
     plt.xscale("log")
